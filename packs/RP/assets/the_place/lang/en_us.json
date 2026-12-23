@@ -1,4 +1,5 @@
 {
+    "the_place": "The Place",
     "advancement.the_place.below_zero": "Below Zero",
     "advancement.the_place.below_zero.desc": "Stumble into the Deepslate layer",
     "advancement.the_place.camouflage": "Camouflage",
@@ -19,6 +20,8 @@
 
     "painting.the_place.destination.title": "Destination",
     "painting.the_place.destination.author": "ExDrill",
+    "painting.the_place.kawaii.title": "Kawaii",
+    "painting.the_place.kawaii.author": "ExDrill",
     "painting.the_place.nogg.title": "Nogg",
     "painting.the_place.nogg.author": "ExDrill",
     "painting.the_place.population.title": "Population",
@@ -30,5 +33,11 @@
     "painting.the_place.smug.title": "Smug",
     "painting.the_place.smug.author": "ExDrill",
     "painting.the_place.the_ball.title": "The Ball",
-    "painting.the_place.the_ball.author": "ExDrill"
+    "painting.the_place.the_ball.author": "ExDrill",
+    "painting.the_place.the_beginning.title": "The Beginning",
+    "painting.the_place.the_beginning.author": "Dead Comedian",
+    "painting.the_place.the_happy_man.title": "The Happy Man",
+    "painting.the_place.the_happy_man.author": "ExDrill",
+    "painting.the_place.the_void_man.title": "The Void Man",
+    "painting.the_place.the_void_man.author": "ExDrill"
 }

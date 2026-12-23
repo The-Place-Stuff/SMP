@@ -1,0 +1,1 @@
+execute in minecraft:overworld as @e[type=minecraft:happy_ghast, x=0] run function the_place:happy_ghast/tick_cloud_layer_boost

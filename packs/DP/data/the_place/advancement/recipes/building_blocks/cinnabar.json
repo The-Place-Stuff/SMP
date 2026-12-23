@@ -1,0 +1,43 @@
+{
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+        "has_netherrack": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:netherrack"
+                    }
+                ]
+            }
+        },
+        "has_sulfur": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:sulfur"
+                    }
+                ]
+            }
+        },
+        "has_the_recipe": {
+            "conditions": {
+                "recipe": "the_place:cinnabar"
+            },
+            "trigger": "minecraft:recipe_unlocked"
+        }
+    },
+    "requirements": [
+        [
+            "has_the_recipe",
+            "has_sulfur",
+            "has_netherrack"
+        ]
+    ],
+    "rewards": {
+        "recipes": [
+            "the_place:cinnabar"
+        ]
+    }
+}

@@ -24,13 +24,12 @@ const data: Record<string, string> = {
 
 function createRecipeData(id: string, duplicateMaterial: string) {
     return {
-        type: 'minecraft:crafting_shaped',
+        type: 'minecraft:crafting_shapeless',
         category: 'misc',
-        key: {
-            C: duplicateMaterial,
-            S: `minecraft:${id}_armor_trim_smithing_template`
-        },
-        pattern: ['CCC', 'CSC', 'CCC'],
+        ingredients: [
+            duplicateMaterial,
+            `minecraft:${id}_armor_trim_smithing_template`
+        ],
         result: {
             count: 2,
             id: `minecraft:${id}_armor_trim_smithing_template`

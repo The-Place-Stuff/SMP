@@ -1,0 +1,2 @@
+execute if entity @s[predicate=the_place:above_cloud_layer] run function the_place:happy_ghast/add_cloud_layer_boost
+execute unless entity @s[predicate=the_place:above_cloud_layer] run function the_place:happy_ghast/remove_cloud_layer_boost
